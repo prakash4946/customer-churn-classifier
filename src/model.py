@@ -30,8 +30,8 @@ class LogisticRegressionGD:
     """Full-batch gradient descent on a class-weighted log loss.
 
     With ``class_weight='balanced'`` each class contributes equally to the
-    loss regardless of its frequency, which matters when only ~1 in 5
-    customers churns: an unweighted model can look accurate by rarely
+    loss regardless of its frequency, which matters when a minority of
+    customers churn (35% in this synthetic data): an unweighted model can look accurate by rarely
     predicting churn.
     """
 
