@@ -1,0 +1,97 @@
+{
+  "data": "synthetic (generated in src/data.py, seed=42)",
+  "n_total": 5000,
+  "n_train": 3751,
+  "n_test": 1249,
+  "churn_rate_train": 0.3511,
+  "churn_rate_test": 0.3507,
+  "features": [
+    "tenure_months",
+    "monthly_charges",
+    "total_charges",
+    "support_calls",
+    "late_payments",
+    "data_usage_gb",
+    "contract_month_to_month",
+    "contract_two_year",
+    "paperless_billing",
+    "has_streaming",
+    "senior_citizen",
+    "dependents",
+    "charges_per_gb",
+    "support_per_year",
+    "is_new_customer",
+    "high_charges_new",
+    "log_total_charges"
+  ],
+  "final_weighted_train_loss": 0.5192,
+  "chosen_threshold_from_train_f1": 0.49,
+  "test_metrics_weighted_at_0.5": {
+    "threshold": 0.5,
+    "roc_auc": 0.8136,
+    "accuracy": 0.739,
+    "precision": 0.5986,
+    "recall": 0.7763,
+    "f1": 0.6759,
+    "confusion": {
+      "tp": 340,
+      "fp": 228,
+      "tn": 583,
+      "fn": 98
+    }
+  },
+  "test_metrics_weighted_at_chosen_threshold": {
+    "threshold": 0.49,
+    "roc_auc": 0.8136,
+    "accuracy": 0.735,
+    "precision": 0.5918,
+    "recall": 0.7877,
+    "f1": 0.6758,
+    "confusion": {
+      "tp": 345,
+      "fp": 238,
+      "tn": 573,
+      "fn": 93
+    }
+  },
+  "test_metrics_unweighted_at_0.5": {
+    "threshold": 0.5,
+    "roc_auc": 0.8138,
+    "accuracy": 0.7582,
+    "precision": 0.6868,
+    "recall": 0.5708,
+    "f1": 0.6234,
+    "confusion": {
+      "tp": 250,
+      "fp": 114,
+      "tn": 697,
+      "fn": 188
+    }
+  },
+  "top_coefficients": [
+    {
+      "feature": "tenure_months",
+      "coefficient": -0.606
+    },
+    {
+      "feature": "monthly_charges",
+      "coefficient": 0.562
+    },
+    {
+      "feature": "contract_month_to_month",
+      "coefficient": 0.539
+    },
+    {
+      "feature": "support_calls",
+      "coefficient": 0.476
+    },
+    {
+      "feature": "total_charges",
+      "coefficient": -0.451
+    },
+    {
+      "feature": "late_payments",
+      "coefficient": 0.427
+    }
+  ]
+}
